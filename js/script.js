@@ -129,17 +129,13 @@ document.addEventListener("DOMContentLoaded", function() {
 
 const runCounter = (counter) => {
     const target = +counter.getAttribute('data-target');
-    let count = 0;
+    let step = 0;
 
     const updateCount = () => {
-        const increment = target / speed;
-        if (count < target) {
-            count += increment;
-            counter.innerText = Math.ceil(count);
-            setTimeout(updateCount, 20);
-        } else {
-            counter.innerText = target;
-        }
+        step++;
+        // Tam sayı adımla hesapla: ondalık toplama hatası hedefi bir aşırmasın
+        counter.innerText = Math.ceil(target * step / speed);
+        if (step < speed) setTimeout(updateCount, 20);
     };
     updateCount();
 };

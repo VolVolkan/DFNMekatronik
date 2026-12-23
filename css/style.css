@@ -433,7 +433,7 @@ nav ul li a:hover::after {
  * ========================================= */
 .about-section {
     position: relative;
-    background: url('pictures/about.webp') no-repeat center center/cover;
+    background: url('../pictures/about.webp') no-repeat center center/cover;
     padding: 100px 0;
     min-height: 600px;
     display: flex;
